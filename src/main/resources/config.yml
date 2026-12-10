@@ -1,0 +1,35 @@
+
+# SimpleTPA - Configurações
+
+settings:
+  teleport-delay: 5
+  cooldown: 30
+  request-expiration: 60
+  cancel-on-move: true
+
+messages:
+  prefix: "&8[&bSimpleTPA&8] "
+
+  no-player: "&cJogador não encontrado ou offline."
+  cannot-self: "&cVocê não pode enviar TPA para si mesmo."
+
+  request-sent: "&aSolicitação enviada para &e%player%&a!"
+  request-received: "&e%player% &aquer teleportar até você."
+  here-request-received: "&e%player% &aquer que você vá até ele."
+
+  accepted: "&aSolicitação aceita!"
+  denied: "&cSolicitação recusada."
+  expired: "&cSua solicitação expirou."
+  cancelled: "&cSolicitação cancelada."
+
+  teleporting: "&aTeleportando em &e%seconds% &asegundos..."
+  teleported: "&aTeleporte realizado com sucesso!"
+  moved: "&cTeleporte cancelado porque você se movimentou."
+
+  cooldown: "&cAguarde &e%seconds% &csegundos para solicitar outro TPA."
+  disabled: "&cVocê desativou suas solicitações de TPA."
+  enabled: "&aVocê ativou suas solicitações de TPA."
+  requests-disabled: "&cEsse jogador desativou as solicitações de TPA."
+
+  no-request: "&cVocê não possui solicitações pendentes."
+  
