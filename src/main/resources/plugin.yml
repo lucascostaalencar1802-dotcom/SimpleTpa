@@ -1,0 +1,29 @@
+
+name: SimpleTPA
+version: 1.0.0
+main: br.simpletpa.SimpleTPA
+api-version: '1.21'
+author: Lucas
+description: Plugin simples de teleporte entre jogadores
+
+commands:
+  tpa:
+    description: Solicitar teleporte para um jogador
+    usage: /tpa <jogador>
+
+  tpahere:
+    description: Pedir para um jogador vir até você
+    usage: /tpahere <jogador>
+
+  tpaccept:
+    description: Aceitar solicitação de teleporte
+
+  tpdeny:
+    description: Recusar solicitação de teleporte
+
+  tpcancel:
+    description: Cancelar solicitação de teleporte
+
+  tpatoggle:
+    description: Ativar ou desativar solicitações de TPA
+    
